@@ -19,6 +19,7 @@ import funkin.data.*;
 import funkin.states.options.*;
 import funkin.states.*;
 import funkin.states.editors.MasterEditorMenu;
+import funkin.backend.FunkinText;
 
 // todo add null safety later
 class MainMenuState extends MusicBeatState
@@ -100,7 +101,7 @@ class MainMenuState extends MusicBeatState
 		
 		final ver = "Nightmare Vision Engine v" + Main.NMV_VERSION + '\n[Modified Build]';
 		
-		final verionDesc:FlxText = new FlxText(12, 0, 0, ver, 16);
+		final verionDesc:FunkinText = new FunkinText(12, 0, 0, ver, 16);
 		verionDesc.setFormat(Paths.DEFAULT_FONT, 16, FlxColor.WHITE, LEFT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
 		verionDesc.borderSize = 1.5;
 		verionDesc.y = FlxG.height - verionDesc.height - 12;
