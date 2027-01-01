@@ -342,7 +342,7 @@ class WIPNoteSkinEditor extends UIState
 				case 'Blue':
 					skin.data.arrowRGB[id].b = colour;
 			}
-			skin.colors[id] = skin.data.arrowRGB[id];
+			skin.noteColors[id] = skin.data.arrowRGB[id];
 			
 			updateStrumColors();
 		}
@@ -722,7 +722,7 @@ class WIPNoteSkinEditor extends UIState
 				"susSplashOrigin": getSusSplashOrigin(),
 				
 				"inGameColoring": skin.inEngineColoring,
-				"arrowRGB": skin.colors
+				"arrowRGB": skin.noteColors
 			}
 		final dataToSave:String = Json.stringify(json, "\t");
 		

@@ -91,7 +91,7 @@ class StrumNote extends funkin.game.modchart.ModchartNote
 		note ??= lastNote;
 		lastNote = note;
 		
-		final fallback = skin.colors != null ? NoteUtil.colorToArray(skin.colors[noteData]) : NoteUtil.getCurColors(noteData, (isQuant && note != null) ? note.quant : 4, player)
+		final fallback = skin.noteColors != null ? NoteUtil.colorToArray(skin.noteColors[noteData]) : NoteUtil.getCurColors(noteData, (isQuant && note != null) ? note.quant : 4, player)
 			.getColors();
 			
 		var arr:Array<FlxColor> = note?.rgbGraphics?.getColors();

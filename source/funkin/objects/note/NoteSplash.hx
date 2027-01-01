@@ -88,7 +88,7 @@ class NoteSplash extends funkin.game.modchart.ModchartNote
 	{
 		if (colors == null) return;
 		
-		final sanitzedColourArray = colors ?? NoteUtil.colorToArray(skin.colors[data]);
+		final sanitzedColourArray = colors ?? NoteUtil.colorToArray(skin.noteColors[data]);
 		
 		rgbGraphics.enabled = skin.inEngineColoring;
 		rgbGraphics.setColors(sanitzedColourArray);

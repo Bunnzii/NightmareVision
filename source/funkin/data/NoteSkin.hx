@@ -58,7 +58,8 @@ class NoteSkin implements IFlxDestroyable
 	
 	// coloring
 	public var inEngineColoring:Bool = true;
-	public var colors:Array<ColorList> = [];
+	public var noteColors:Array<ColorList> = [];
+	public var quantColors:Array<ColorList> = [];
 	
 	// sing anims
 	public var singAnimations = ['singLEFT', 'singDOWN', 'singUP', 'singRIGHT'];
@@ -108,7 +109,8 @@ class NoteSkin implements IFlxDestroyable
 		susSplashScale = data.susSplashScale;
 		
 		inEngineColoring = data.inGameColoring;
-		colors = data.arrowRGB;
+		noteColors = data.arrowRGB;
+		quantColors = data.quantRGB;
 	}
 	
 	public function destroy()
@@ -174,6 +176,7 @@ class NoteSkin implements IFlxDestroyable
 		data.susSplashScale ??= 1;
 		
 		data.arrowRGB ??= NoteUtil.defaultColors.copy();
+		data.quantRGB ??= NoteUtil.quantDefaultColors.copy();
 		data.inGameColoring ??= true;
 	}
 }
@@ -206,7 +209,8 @@ typedef NoteSkinData =
 	?susSplashScale:Float,
 	
 	?inGameColoring:Bool,
-	?arrowRGB:Array<ColorList>
+	?arrowRGB:Array<ColorList>,
+	?quantRGB:Array<ColorList>
 }
 
 typedef Animation =

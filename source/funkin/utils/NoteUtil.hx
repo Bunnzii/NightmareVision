@@ -437,8 +437,8 @@ class NoteUtil
 		
 		final idx = id > skin.keys ? 0 : id;
 		
-		var colors = skin.colors[idx];
-		if (ClientPrefs.quants && quant != 0) colors = quantDefaultColors[quants.indexOf(quant)];
+		var colors = skin.noteColors[idx];
+		if (ClientPrefs.quants && quant != 0) colors = skin.quantColors[quants.indexOf(quant)];
 		
 		return new RGBGraphics(colors.r, colors.g, colors.b);
 	}
